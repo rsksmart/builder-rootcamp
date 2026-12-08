@@ -6,10 +6,10 @@
     "test:fork": "tsx fork-test.ts"
   },
   "dependencies": {
-    "viem": "^2.0.0"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
-    "tsx": "^4.0.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.0.0"
   }
 }
